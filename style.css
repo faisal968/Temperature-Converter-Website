@@ -1,0 +1,91 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #4dabf7, #0d6efd);
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  width: 90%;
+  max-width: 400px;
+}
+
+h1 {
+  color: #0d6efd;
+  margin-bottom: 10px;
+}
+
+p {
+  color: #555;
+  margin-bottom: 25px;
+}
+
+.converter-box label {
+  display: block;
+  font-weight: 500;
+  margin: 10px 0 5px;
+  color: #333;
+}
+
+.converter-box input,
+.converter-box select {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid #0d6efd;
+  border-radius: 8px;
+  outline: none;
+  margin-bottom: 15px;
+  transition: 0.3s;
+}
+
+.converter-box input:focus,
+.converter-box select:focus {
+  border-color: #ffda79;
+}
+
+button {
+  background-color: #0d6efd;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #ffda79;
+  color: #333;
+}
+
+.result-box {
+  margin-top: 20px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #0d6efd;
+  min-height: 30px;
+}
+
+footer {
+  margin-top: 30px;
+  color: white;
+  text-align: center;
+  font-size: 0.9rem;
+}
